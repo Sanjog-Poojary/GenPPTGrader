@@ -7,10 +7,10 @@ This file governs how AI coding agents (Antigravity IDE) operate on this reposit
 HackGrade is an AI-assisted triage system for hackathon PPT/PDF submissions. It scores decks via a multimodal LLM against a fixed rubric and routes them into human-reviewed tiers. **It never issues a final rejection or shortlist without human confirmation.** This constraint is load-bearing — see §4.
 
 Reference docs (read in this order for full context):
-1. `PRD.md` — what this system does and why.
-2. `ARCHITECTURE.md` — how components fit together.
-3. `TECH_STACK.md` — what to build with, and what's explicitly rejected.
-4. `MILESTONES.md` — the goal queue this loop executes against.
+1. `docs/PRD.md` — what this system does and why.
+2. `docs/ARCHITECTURE.md` — how components fit together.
+3. `docs/TECH_STACK.md` — what to build with, and what's explicitly rejected.
+4. `docs/MILESTONES.md` — the goal queue this loop executes against.
 
 ---
 
